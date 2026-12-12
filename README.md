@@ -4,13 +4,13 @@
 > **免 Root、免电脑，装完即用。**
 
 <p align="center">
-  <a href="https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.2.1/calllog-generator-v1.2.1.apk">
-    <img src="https://img.shields.io/badge/⬇️_一键下载_v1.2.1-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="一键下载 v1.2.1">
+  <a href="https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.3.0/calllog-generator-v1.3.0.apk">
+    <img src="https://img.shields.io/badge/⬇️_一键下载_v1.3.0-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="一键下载 v1.3.0">
   </a>
 </p>
 
 <p align="center">
-  <b>点击上方按钮或 <a href="https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.2.1/calllog-generator-v1.2.1.apk">这里</a> 直接下载安装包</b>
+  <b>点击上方按钮或 <a href="https://github.com/caoyingnan135-collab/calllog-generator/releases/download/v1.3.0/calllog-generator-v1.3.0.apk">这里</a> 直接下载安装包</b>
 </p>
 
 ---
